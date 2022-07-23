@@ -1,4 +1,4 @@
-# SimpleMango wiki
+# SculkHorn wiki
 ## Information
 * Radius of atack : `3.5`
 
