@@ -2,7 +2,9 @@
 ## Information
 * Radius of atack : `3.5`
 
-* Damage attack by difficulty:
+* Type of damage: Explosive
+
+* Damage attack by difficulty: 
 
 | Difficulty | Damage |
 |--|--|
