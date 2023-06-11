@@ -1,19 +1,8 @@
 # SculkHorn wiki
 ## Information
-* Radius of atack : `3.5`
+#### **Sculk Horn - Default Statistics**
 
-* Type of damage: Explosive
-
-* Damage attack by difficulty: 
-
-| Difficulty | Damage |
-|--|--|
-| Easy| `9` |
-| Normal | `15` |
-| Hard| `22.5` |
-
-* Recipe:
-  * Horn
-  * Echo Shard x8
-
-![Recipe](https://i.imgur.com/jECNLYx.png)
+|Horn| Damage | Cooldown|Area/Distance|
+|--|--|--|--|
+| Distance | 8 | 10s | 16 |
+| Area| 12 | 15s | 3.5 |
